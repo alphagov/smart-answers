@@ -22,14 +22,6 @@ require "gds_api/test_helpers/publishing_api"
 require "gds_api/test_helpers/worldwide"
 require_relative "support/fixture_methods"
 
-class RedisDouble
-  def hgetall
-    {}
-  end
-end
-
-Rails.application.config.emergency_banner_redis_client = RedisDouble.new
-
 class ActiveSupport::TestCase
   include FixtureMethods
   include GdsApi::TestHelpers::ContentStore
