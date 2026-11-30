@@ -210,11 +210,10 @@ GEM
       capybara (>= 3.36)
       puma
       selenium-webdriver (>= 4.0)
-    govuk_web_banners (1.45.0)
+    govuk_web_banners (2.0.0)
       govuk_app_config (>= 9)
       govuk_publishing_components
       rails (>= 7)
-      redis
     hashdiff (1.3.0)
     htmlentities (4.4.2)
     http-accept (1.7.0)
@@ -574,10 +573,6 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    redis (6.1.1)
-      redis-client (= 0.31.0)
-    redis-client (0.31.0)
-      connection_pool
     regexp_parser (2.13.4)
     reline (0.7.0)
       io-console (~> 0.5)
