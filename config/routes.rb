@@ -3,9 +3,7 @@ Rails.application.routes.draw do
   root to: "smart_answers#index"
 
   get "/healthcheck/live", to: proc { [200, {}, %w[OK]] }
-  get "/healthcheck/ready", to: GovukHealthcheck.rack_response(
-    GovukHealthcheck::EmergencyBannerRedis,
-  )
+  get "/healthcheck/ready", to: GovukHealthcheck.rack_response
 
   mount GovukPublishingComponents::Engine, at: "/component-guide" if Rails.env.development?
 
