@@ -210,7 +210,7 @@ GEM
       capybara (>= 3.36)
       puma
       selenium-webdriver (>= 4.0)
-    govuk_web_banners (2.0.0)
+    govuk_web_banners (2.1.0)
       govuk_app_config (>= 9)
       govuk_publishing_components
       rails (>= 7)
