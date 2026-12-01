@@ -192,7 +192,7 @@ GEM
     govuk_personalisation (1.2.0)
       plek (>= 1.9.0)
       rails (>= 6, < 9)
-    govuk_publishing_components (71.2.0)
+    govuk_publishing_components (72.0.0)
       chartkick
       govuk_app_config
       govuk_personalisation (>= 0.7.0)
@@ -210,7 +210,7 @@ GEM
       capybara (>= 3.36)
       puma
       selenium-webdriver (>= 4.0)
-    govuk_web_banners (2.0.0)
+    govuk_web_banners (2.1.0)
       govuk_app_config (>= 9)
       govuk_publishing_components
       rails (>= 7)
