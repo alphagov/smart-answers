@@ -134,6 +134,10 @@ module SmartAnswer::Calculators
       @passport_country == "estonia" || @passport_country == "estonia-alien-passport"
     end
 
+    def passport_country_is_eritrea?
+      @passport_country == "eritrea"
+    end
+
     def passport_country_is_hong_kong?
       @passport_country == "hong-kong"
     end

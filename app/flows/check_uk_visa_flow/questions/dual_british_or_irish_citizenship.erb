@@ -2,6 +2,12 @@
   Are you a dual British or Irish citizen?
 <% end %>
 
+<% if calculator.passport_country_is_eritrea? %>
+  <% govspeak_for :body do %>
+    % You cannot get a Standard Visitor visa if you are a national of Eritrea because there is a [temporary visa restriction](/guidance/visa-penalties-changes-to-the-uk-visa-system), unless a recognised exception applies. %
+  <% end %>
+<% end %>
+
 <% options(
   "yes": "Yes",
   "no": "No",
