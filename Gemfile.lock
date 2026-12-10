@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    action_text-trix (2.1.20)
+    action_text-trix (2.1.21)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -162,7 +162,7 @@ GEM
       rake (~> 13.3)
     googleapis-common-protos-types (1.25.0)
       google-protobuf (~> 4.26)
-    govspeak (10.11.12)
+    govspeak (10.11.13)
       actionview (>= 6, < 8.1.5)
       addressable (>= 2.3.8, < 2.10.1)
       govuk_publishing_components (>= 43)
@@ -624,8 +624,8 @@ GEM
     ruby-progressbar (1.13.0)
     ruby2_keywords (0.0.5)
     rubyzip (3.7.0)
-    sanitize (7.0.2)
-      crass (~> 1.0.8)
+    sanitize (7.0.4)
+      crass (~> 1.0.9)
       nokogiri (>= 1.19.7)
     sass-embedded (1.104.1)
       google-protobuf (~> 4.31)
