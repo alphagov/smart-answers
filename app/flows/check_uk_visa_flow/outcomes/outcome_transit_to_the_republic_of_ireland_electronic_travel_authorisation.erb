@@ -1,12 +1,12 @@
 <% text_for :title do %>
-  You'll need an electronic travel authorisation (ETA) to pass through UK border control
+  You'll need an electronic travel authorisation (ETA) to pass through UK passport control
 <% end %>
 
 <% govspeak_for :body do %>
   <% if calculator.passport_country_is_taiwan? %>
     <%= render partial: "electronic_travel_authorisation_taiwan", locals: {calculator: calculator} %>
   <% end %>
-  You'll need an ETA because you will always pass through UK border control to transit to the Republic of Ireland.
+  You'll need an ETA because you will always pass through UK passport control to continue your onward journey to Ireland.
 
   [Apply for an ETA](/guidance/apply-for-an-electronic-travel-authorisation-eta).
 
