@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "jasmine-browser-runner": "^5.0.0",
-    "jasmine-core": "^7.0.2"
+    "jasmine-core": "^7.1.0"
   },
   "devDependencies": {
     "standard": "^17.0.0",
