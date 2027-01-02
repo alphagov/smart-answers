@@ -40,14 +40,14 @@ module SmartAnswer
 
       REDUCED_MAINTENTANCE_LOAN_AMOUNTS = {
         "2025-2026" => {
-          "at-home" => 2_396,
-          "away-in-london" => 3_194,
-          "away-outside-london" => 4_485,
+          "at-home" => 2_066,
+          "away-in-london" => 3_865,
+          "away-outside-london" => 2_753,
         },
         "2026-2027" => {
-          "at-home" => 2_461,
-          "away-in-london" => 3_281,
-          "away-outside-london" => 4_607,
+          "at-home" => 2_122,
+          "away-in-london" => 3_970,
+          "away-outside-london" => 2_828,
         },
         "2027-2028" => {
           "at-home" => 2_122,
