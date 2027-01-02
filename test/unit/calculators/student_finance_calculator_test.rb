@@ -172,6 +172,21 @@ module SmartAnswer
         end
       end
 
+      context "reduced Maintenance Loan in NHS bursary years" do
+        {
+          "2025-2026" => { "at-home" => 2_066, "away-in-london" => 3_865, "away-outside-london" => 2_753 },
+          "2026-2027" => { "at-home" => 2_122, "away-in-london" => 3_970, "away-outside-london" => 2_828 },
+          "2027-2028" => { "at-home" => 2_122, "away-in-london" => 3_970, "away-outside-london" => 2_828 },
+        }.each do |course_start, amounts|
+          amounts.each do |residence, amount|
+            should "be £#{amount} in #{course_start} for #{residence}" do
+              calculator = StudentFinanceCalculator.new(course_start:, residence:)
+              assert_equal amount, calculator.reduced_maintenance_loan_for_healthcare
+            end
+          end
+        end
+      end
+
       context "in 2025-2026" do
         current_year = "2025-2026"
 
@@ -423,7 +438,7 @@ module SmartAnswer
             @doctor_or_dentist = true
           end
 
-          should "be £3_194 for students living away from home in London" do
+          should "be £3_865 for students living away from home in London" do
             calculator = StudentFinanceCalculator.new(
               course_start: current_year,
               household_income: @household_income,
@@ -431,10 +446,10 @@ module SmartAnswer
               doctor_or_dentist: @doctor_or_dentist,
             )
 
-            assert_equal 3_194, calculator.reduced_maintenance_loan_for_healthcare
+            assert_equal 3_865, calculator.reduced_maintenance_loan_for_healthcare
           end
 
-          should "be £4_485 for students living away from home outside London" do
+          should "be £2_753 for students living away from home outside London" do
             calculator = StudentFinanceCalculator.new(
               course_start: current_year,
               household_income: @household_income,
@@ -442,10 +457,10 @@ module SmartAnswer
               doctor_or_dentist: @doctor_or_dentist,
             )
 
-            assert_equal 4_485, calculator.reduced_maintenance_loan_for_healthcare
+            assert_equal 2_753, calculator.reduced_maintenance_loan_for_healthcare
           end
 
-          should "be £2_396 for students living at home" do
+          should "be £2_066 for students living at home" do
             calculator = StudentFinanceCalculator.new(
               course_start: current_year,
               household_income: @household_income,
@@ -453,7 +468,7 @@ module SmartAnswer
               doctor_or_dentist: @doctor_or_dentist,
             )
 
-            assert_equal 2_396, calculator.reduced_maintenance_loan_for_healthcare
+            assert_equal 2_066, calculator.reduced_maintenance_loan_for_healthcare
           end
         end
       end
@@ -708,7 +723,7 @@ module SmartAnswer
             @doctor_or_dentist = true
           end
 
-          should "be £3194 for students living away from home in London" do
+          should "be £3865 for students living away from home in London" do
             calculator = StudentFinanceCalculator.new(
               course_start: current_year,
               household_income: @household_income,
@@ -716,10 +731,10 @@ module SmartAnswer
               doctor_or_dentist: @doctor_or_dentist,
             )
 
-            assert_equal 3194, calculator.reduced_maintenance_loan_for_healthcare
+            assert_equal 3865, calculator.reduced_maintenance_loan_for_healthcare
           end
 
-          should "be £4485 for students living away from home outside London" do
+          should "be £2753 for students living away from home outside London" do
             calculator = StudentFinanceCalculator.new(
               course_start: current_year,
               household_income: @household_income,
@@ -727,10 +742,10 @@ module SmartAnswer
               doctor_or_dentist: @doctor_or_dentist,
             )
 
-            assert_equal 4485, calculator.reduced_maintenance_loan_for_healthcare
+            assert_equal 2753, calculator.reduced_maintenance_loan_for_healthcare
           end
 
-          should "be £2396 for students living at home" do
+          should "be £2066 for students living at home" do
             calculator = StudentFinanceCalculator.new(
               course_start: current_year,
               household_income: @household_income,
@@ -738,7 +753,7 @@ module SmartAnswer
               doctor_or_dentist: @doctor_or_dentist,
             )
 
-            assert_equal 2396, calculator.reduced_maintenance_loan_for_healthcare
+            assert_equal 2066, calculator.reduced_maintenance_loan_for_healthcare
           end
         end
       end
