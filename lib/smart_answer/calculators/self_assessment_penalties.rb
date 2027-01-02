@@ -25,9 +25,9 @@ module SmartAnswer::Calculators
         "2020-21": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2021).begins_on,
         "2021-22": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2022).begins_on,
         "2022-23": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2023).begins_on,
-        "2023-24": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2025).begins_on,
-        "2024-25": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2026).begins_on,
-        "2025-26": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2027).begins_on,
+        "2023-24": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2024).begins_on,
+        "2024-25": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2025).begins_on,
+        "2025-26": OFFLINE_FILING_DEADLINE_YEAR.starting_in(2026).begins_on,
       },
       payment_deadline: {
         "2019-20": PAYMENT_DEADLINE_YEAR.starting_in(2021).begins_on,

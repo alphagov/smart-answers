@@ -419,6 +419,27 @@ module SmartAnswer::Calculators
         @calculator.submission_method = "paper"
       end
 
+      # Paper returns are due by 31 October after the end of the tax year
+      {
+        "2019-20" => 2020,
+        "2020-21" => 2021,
+        "2021-22" => 2022,
+        "2022-23" => 2023,
+        "2023-24" => 2024,
+        "2024-25" => 2025,
+        "2025-26" => 2026,
+      }.each do |tax_year, deadline_year|
+        should "have a filing deadline of 31 October #{deadline_year} for #{tax_year}" do
+          @calculator.tax_year = tax_year
+
+          @calculator.filing_date = Date.new(deadline_year, 10, 31)
+          assert_equal 0, @calculator.late_filing_penalty
+
+          @calculator.filing_date = Date.new(deadline_year, 11, 1)
+          assert_equal 100, @calculator.late_filing_penalty
+        end
+      end
+
       context "filed during Covid easement" do
         setup do
           @calculator.filing_date = Date.parse("2021-01-28")
